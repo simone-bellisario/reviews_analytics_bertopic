@@ -1,4 +1,5 @@
-An end-to-end NLP pipeline that transforms raw Glassdoor employee reviews into structured, topic-labeled insights.
+An end-to-end NLP pipeline that transforms raw Glassdoor employee reviews into structured, topic-labeled insights. This project was part of my final assignment during my master in artificial intelligence and data analytics.
+
 The pipeline processes "pros" and "cons" review fields separately, so that positive and negative feedback each produce their own topic taxonomy.
 The workflow covers four stages:
 
